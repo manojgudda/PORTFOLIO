@@ -40,6 +40,10 @@
       nav a {
         color: white;
         text-decoration: none;
+        transition: color 0.2s;
+      }
+      nav a:hover {
+        color: #aaa;
       }
       .hero {
         min-height: 90vh;
@@ -84,6 +88,13 @@
         border-radius: 12px;
         text-decoration: none;
         font-weight: bold;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: opacity 0.2s;
+      }
+      .btn:hover {
+        opacity: 0.85;
       }
       .primary {
         background: white;
@@ -120,6 +131,53 @@
         border-radius: 12px;
         border: 1px solid #222;
       }
+      /* Project Card Styling */
+      .project-card {
+        background: #141414;
+        border: 1px solid #282828;
+        border-radius: 20px;
+        padding: 35px;
+        margin-top: 25px;
+        max-width: 800px;
+      }
+      .project-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 15px;
+      }
+      .project-header h3 {
+        font-size: 1.6rem;
+      }
+      .badge {
+        font-size: 0.8rem;
+        background: rgba(46, 204, 113, 0.15);
+        color: #2ecc71;
+        border: 1px solid rgba(46, 204, 113, 0.3);
+        padding: 5px 12px;
+        border-radius: 20px;
+      }
+      .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 18px 0 25px 0;
+      }
+      .project-tag {
+        font-size: 0.85rem;
+        background: #1f1f1f;
+        padding: 6px 14px;
+        border-radius: 8px;
+        border: 1px solid #333;
+        color: #ddd;
+      }
+      .project-links {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
       .footer {
         text-align: center;
         padding: 40px;
@@ -154,17 +212,15 @@
         </p>
 
         <div class="btns">
-          <a class="btn primary" href="https://github.com/manojgudda">GitHub</a>
-          <a class="btn secondary" href="mailto:manojkumargudda9939@gmail.com"
-            >Contact Me</a
-          >
+          <a class="btn primary" href="https://github.com/manojgudda" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn secondary" href="mailto:manojkumargudda9939@gmail.com">Contact Me</a>
         </div>
       </div>
 
       <div class="card">
         <h3>Profile Snapshot</h3>
         <p><strong>Education:</strong> Parul University</p>
-        <p><strong>CGPA:</strong> 6.96 </p>
+        <p><strong>CGPA:</strong> 6.96</p>
         <p><strong>Semester:</strong> 5th Semester</p>
         <p><strong>Location:</strong> Vadodara, India</p>
         <p><strong>Languages:</strong> English, Hindi, Telugu, Urdu</p>
@@ -200,14 +256,25 @@
 
     <section id="project">
       <h2>Featured Project</h2>
-      <br />
-      <h3>Finance OS (Ongoing)</h3>
-      <br />
-      <p>
-        Developing a personal finance management platform using Python Full
-        Stack technologies. Focused on financial tracking, budgeting, analytics,
-        database integration, and scalable software design.
-      </p>
+      <div class="project-card">
+        <div class="project-header">
+          <h3>Finance OS</h3>
+          <span class="badge">● Live Production</span>
+        </div>
+        <p>
+          A comprehensive full-stack personal finance platform designed for tracking income, managing expenses, and visualizing financial analytics with robust backend integration and data persistence.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Django / Full Stack</span>
+          <span class="project-tag">Database Management</span>
+          <span class="project-tag">Render Cloud</span>
+        </div>
+        <div class="project-links">
+          <a class="btn primary" href="https://finance-os-the-leagacy.onrender.com/" target="_blank" rel="noopener noreferrer">View Live App ↗</a>
+          <a class="btn secondary" href="https://github.com/manojgudda/FINANCE-OS---THE-LEAGACY-" target="_blank" rel="noopener noreferrer">Source Code</a>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
@@ -215,9 +282,9 @@
       <br />
       <p>Email: manojkumargudda9939@gmail.com</p>
       <p>Phone: +91 8697755529</p>
-      <p>GitHub: github.com/manojgudda</p>
-      <p>LeetCode: leetcode.com/u/manojgudda</p>
-      <p>HackerRank: hackerrank.com/profile/manojkumargudda1</p>
+      <p>GitHub: <a href="https://github.com/manojgudda" target="_blank" rel="noopener noreferrer" style="color:#cfcfcf;">github.com/manojgudda</a></p>
+      <p>LeetCode: <a href="https://leetcode.com/u/manojgudda" target="_blank" rel="noopener noreferrer" style="color:#cfcfcf;">leetcode.com/u/manojgudda</a></p>
+      <p>HackerRank: <a href="https://hackerrank.com/profile/manojkumargudda1" target="_blank" rel="noopener noreferrer" style="color:#cfcfcf;">hackerrank.com/profile/manojkumargudda1</a></p>
     </section>
 
     <div class="footer">© 2026 Manoj Kumar Gudda • Portfolio Website</div>
